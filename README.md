@@ -320,6 +320,7 @@
 | [Clerk](https://clerk.com) | Drop-in React components for authentication and authorization | `apiKey` | Yes |
 | [ContaShare](https://contashare.com) | Contact details a customer chose to share, read over OAuth, with a signed webhook when they change | `OAuth` | Yes |
 | [Corbado](https://corbado.com) | Passkey-first authentication | `apiKey` | Yes |
+| [DiOTP](https://diotp.diorbit.com) | Send and verify OTPs by SMS or WhatsApp in India with two REST calls. DLT compliant, works before your own DLT registration. Prepaid, priced per OTP | `apiKey` | No |
 | [GetOTP](https://otp.dev/en/docs/) | Implement OTP flow quickly | `apiKey` | No |
 | [Kinde](https://kinde.com) | Authentication for modern applications. Integrates in minutes and free up to 7,500 MAU | `OAuth` | No |
 | [MojoAuth](https://mojoauth.com) | Secure and modern passwordless authentication platform | `apiKey` | Yes |
